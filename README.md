@@ -66,7 +66,7 @@ Sin llave ni registro. Instrucciones en [elofertologo.com.mx/integraciones](http
 ### Recuadro de cupones para tu sitio
 
 ```html
-<iframe src="https://elofertologo.com.mx/widget/cupones" title="Cupones de Mercado Libre México" width="100%" height="420" loading="lazy" style="border:0"></iframe>
+<iframe src="https://elofertologo.com.mx/widget/cupones" title="Cupones de Mercado Libre México" width="100%" height="600" loading="lazy" style="border:0"></iframe>
 ```
 
 ### Conector MCP
