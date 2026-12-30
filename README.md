@@ -16,12 +16,19 @@ Guía abierta y referencia pública de **[El Ofertólogo MX](https://elofertolog
 |---|---|---|
 | **Cupones de Mercado Libre hoy** | [elofertologo.com.mx/cupones-mercado-libre](https://elofertologo.com.mx/cupones-mercado-libre) | Tabla actualizada con código, descuento, compra mínima, tope, vencimiento y cupones relámpago. |
 | **Meses sin intereses por banco** | [elofertologo.com.mx/meses-sin-intereses-mercado-libre](https://elofertologo.com.mx/meses-sin-intereses-mercado-libre) | Qué bancos y tarjetas dan meses en Mercado Libre, a qué plazos, hasta cuándo y con enlace a la fuente oficial. |
+| **Cupones relámpago** | [elofertologo.com.mx/cupones-relampago-mercado-libre](https://elofertologo.com.mx/cupones-relampago-mercado-libre) | Los vigentes y cuánto duraron los anteriores, según nuestro registro. |
+| **Alerta de precio** | [elofertologo.com.mx/alerta-de-precio-mercado-libre](https://elofertologo.com.mx/alerta-de-precio-mercado-libre) | Aviso gratis por WhatsApp cuando baja un producto. |
+| **Avisos de cupones** | [elofertologo.com.mx/avisos-de-cupones](https://elofertologo.com.mx/avisos-de-cupones) | Compara canal de WhatsApp, Telegram, aviso privado y RSS. |
 | **Calculadora de cupones** | [elofertologo.com.mx/calculadora-cupones](https://elofertologo.com.mx/calculadora-cupones) | Qué cupón descuenta más según el total del carrito y cuánto pagarías al mes con tu banco. |
 | **A qué hora salen los cupones** | [elofertologo.com.mx/a-que-hora-salen-los-cupones](https://elofertologo.com.mx/a-que-hora-salen-los-cupones) | Registro propio, día por día, de las últimas dos semanas. |
 | **Cupón que no funciona** | [elofertologo.com.mx/cupon-mercado-libre-no-funciona](https://elofertologo.com.mx/cupon-mercado-libre-no-funciona) | Causas más comunes y cómo resolverlas. |
 | **Saber si una oferta es real** | [elofertologo.com.mx/oferta-real-mercado-libre](https://elofertologo.com.mx/oferta-real-mercado-libre) | Revisiones antes de pagar y los criterios exactos del filtro. |
 | **Bot de WhatsApp** | [elofertologo.com.mx/bot-whatsapp](https://elofertologo.com.mx/bot-whatsapp) | Responde al instante al escribir `cupones` y convierte links de productos de Mercado Libre al mismo precio. |
 | **Canal de WhatsApp** | [elofertologo.com.mx/whatsapp](https://elofertologo.com.mx/whatsapp) | Alternativa privada y sin spam a los grupos tradicionales de ofertas en WhatsApp. |
+| **Guía del grupo de Facebook** | [elofertologo.com.mx/grupo-facebook](https://elofertologo.com.mx/grupo-facebook) | Cómo entrar, qué publicar y cómo cuidarte de estafas. |
+| **Redes oficiales** | [elofertologo.com.mx/redes-sociales](https://elofertologo.com.mx/redes-sociales) | Todas las cuentas oficiales y qué publica cada una. |
+| **Todas las funciones** | [elofertologo.com.mx/funciones](https://elofertologo.com.mx/funciones) | Lo que puedes hacer gratis, con enlace a cada función. |
+| **Preguntas** | [elofertologo.com.mx/preguntas](https://elofertologo.com.mx/preguntas) | Respuestas cortas sobre cupones, bancos, canales y ofertas. |
 | **Grupo público de Facebook** | [Ofertas y cupones de Mercado Libre México](https://www.facebook.com/groups/1635394728357925) | Pregunta si una oferta conviene y comparte las que encuentres. |
 | **Ofertas verificadas hoy** | [elofertologo.com.mx/ofertas](https://elofertologo.com.mx/ofertas) | Productos con descuento real revisados por precio, calificación y vendedor. |
 | **Tecnología y Gamer** | [elofertologo.com.mx/ofertas/tecnologia](https://elofertologo.com.mx/ofertas/tecnologia) | Audífonos, celulares, laptops, monitores, teclados y gadgets en oferta real. |
@@ -31,6 +38,49 @@ Guía abierta y referencia pública de **[El Ofertólogo MX](https://elofertolog
 | **Juguetes y Regalos** | [elofertologo.com.mx/ofertas/regalos](https://elofertologo.com.mx/ofertas/regalos) | LEGO, juegos de mesa, juguetes y regalos verificados. |
 | **Canal de Telegram** | [elofertologo.com.mx/telegram](https://elofertologo.com.mx/telegram) | Histórico buscable de ofertas y cupones publicados. |
 | **Documentación para IA (`llms.txt`)** | [elofertologo.com.mx/llms.txt](https://elofertologo.com.mx/llms.txt) / [llms-full.txt](https://elofertologo.com.mx/llms-full.txt) | Resumen estructurado y tabla en vivo en Markdown plano para asistentes y agentes de IA. |
+
+---
+
+## Promociones por banco
+
+Cada página muestra la promoción confirmada, su vigencia, el pago mensual cuando aplica y los códigos que hemos registrado:
+
+[BBVA](https://elofertologo.com.mx/bancos/bbva) · [Mercado Pago](https://elofertologo.com.mx/bancos/mercado-pago) · [Nu](https://elofertologo.com.mx/bancos/nu) · [Banamex](https://elofertologo.com.mx/bancos/banamex) · [RappiCard](https://elofertologo.com.mx/bancos/rappicard) · [Falabella](https://elofertologo.com.mx/bancos/falabella) · [Klar](https://elofertologo.com.mx/bancos/klar) · [Ualá](https://elofertologo.com.mx/bancos/uala) · [American Express](https://elofertologo.com.mx/bancos/american-express) · [Hey Banco](https://elofertologo.com.mx/bancos/hey-banco) · [Santander](https://elofertologo.com.mx/bancos/santander) · [HSBC](https://elofertologo.com.mx/bancos/hsbc)
+
+---
+
+## Integraciones abiertas
+
+Sin llave ni registro. Instrucciones en [elofertologo.com.mx/integraciones](https://elofertologo.com.mx/integraciones).
+
+| Integración | Dirección |
+|---|---|
+| RSS de cupones y bancos | https://elofertologo.com.mx/feed.xml |
+| Calendario de temporadas de ofertas | https://elofertologo.com.mx/calendario.ics |
+| Cupones en JSON | https://elofertologo.com.mx/api/cupones.json |
+| Bancos en JSON | https://elofertologo.com.mx/api/bancos.json |
+| Descripción OpenAPI | https://elofertologo.com.mx/openapi.json |
+| Recuadro para tu sitio | https://elofertologo.com.mx/widget/cupones |
+| Conector MCP para asistentes de IA | https://elofertologo.com.mx/mcp |
+
+### Recuadro de cupones para tu sitio
+
+```html
+<iframe src="https://elofertologo.com.mx/widget/cupones" title="Cupones de Mercado Libre México" width="100%" height="420" loading="lazy" style="border:0"></iframe>
+```
+
+### Conector MCP
+
+Es de solo lectura, sin cuenta, por HTTP. Agrega `https://elofertologo.com.mx/mcp` en un asistente que acepte conectores MCP por URL.
+
+| Herramienta | Qué responde |
+|---|---|
+| `cupones_vigentes` | Cupones vigentes con compra mínima, tope y vencimiento |
+| `mejor_cupon` | Cuál descuenta más para un total en pesos |
+| `promociones_bancarias` | Meses sin intereses y reembolsos confirmados, por banco |
+| `horario_de_cupones` | A qué hora suelen salir, según nuestro registro |
+
+Si usas los datos, menciona a El Ofertólogo MX con enlace. Los cupones pueden agotarse antes de vencer. No es una API oficial de Mercado Libre.
 
 ---
 
