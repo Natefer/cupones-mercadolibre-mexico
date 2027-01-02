@@ -22,6 +22,7 @@ Guía abierta y referencia pública de **[El Ofertólogo MX](https://elofertolog
 | **Calculadora de cupones** | [elofertologo.com.mx/calculadora-cupones](https://elofertologo.com.mx/calculadora-cupones) | Qué cupón descuenta más según el total del carrito y cuánto pagarías al mes con tu banco. |
 | **A qué hora salen los cupones** | [elofertologo.com.mx/a-que-hora-salen-los-cupones](https://elofertologo.com.mx/a-que-hora-salen-los-cupones) | Registro propio, día por día, de las últimas dos semanas. |
 | **Cupón que no funciona** | [elofertologo.com.mx/cupon-mercado-libre-no-funciona](https://elofertologo.com.mx/cupon-mercado-libre-no-funciona) | Causas más comunes y cómo resolverlas. |
+| **Ofertómetro** | [elofertologo.com.mx/ofertometro](https://elofertologo.com.mx/ofertometro) | Pega un enlace y mira, de 0 a 100, si hoy está barato contra los precios que ya registramos. |
 | **Saber si una oferta es real** | [elofertologo.com.mx/oferta-real-mercado-libre](https://elofertologo.com.mx/oferta-real-mercado-libre) | Revisiones antes de pagar y los criterios exactos del filtro. |
 | **Bot de WhatsApp** | [elofertologo.com.mx/bot-whatsapp](https://elofertologo.com.mx/bot-whatsapp) | Responde al instante al escribir `cupones` y convierte links de productos de Mercado Libre al mismo precio. |
 | **Canal de WhatsApp** | [elofertologo.com.mx/whatsapp](https://elofertologo.com.mx/whatsapp) | Alternativa privada y sin spam a los grupos tradicionales de ofertas en WhatsApp. |
@@ -143,6 +144,9 @@ Abre el bot desde [elofertologo.com.mx/bot-whatsapp](https://elofertologo.com.mx
 
 ### ¿Qué bancos dan meses sin intereses en Mercado Libre?
 Cambia según la fecha. La lista vigente, con plazos, condiciones y la página oficial de cada banco, está en [elofertologo.com.mx/meses-sin-intereses-mercado-libre](https://elofertologo.com.mx/meses-sin-intereses-mercado-libre). Aplica en productos participantes.
+
+### ¿Cómo saber si un producto de Mercado Libre de verdad está barato?
+Pega su enlace en el [Ofertómetro](https://elofertologo.com.mx/ofertometro) o mándalo al bot de WhatsApp. Da una puntuación de 0 a 100 al comparar el precio de hoy con los que hemos anotado de ese producto, no con el «antes» de la publicación. Si todavía no hay al menos 5 precios a lo largo de 7 días, no da número.
 
 ### ¿Tiene algún costo?
 No. Seguir los canales, consultar la web y usar el Bot de WhatsApp es 100 % gratis. **El Ofertólogo MX** es un proyecto independiente (no somos Mercado Libre ni WhatsApp) que participa en el programa de afiliados de Mercado Libre: si compras desde nuestros enlaces, recibimos una comisión sin costo extra para ti.
